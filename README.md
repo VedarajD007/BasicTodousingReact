@@ -1,12 +1,64 @@
-# React + Vite
+# React + Vite Todo App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A simple and fast Todo application built with React and Vite.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+- ⚡️ Instant hot module replacement (HMR) with Vite
+- 📝 Add, view, and manage todos
+- 🧩 Modular React components
+- 🧹 ESLint for code quality
 
-## Expanding the ESLint configuration
+## Getting Started
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+1. **Install dependencies:**
+   ```
+   npm install
+   ```
+
+2. **Run the development server:**
+   ```
+   npm run dev
+   ```
+
+3. **Build for production:**
+   ```
+   npm run build
+   ```
+
+4. **Preview the production build:**
+   ```
+   npm run preview
+   ```
+
+## Project Structure
+
+```
+src/
+  components/
+    Todo.jsx        # Main todo component
+  App.jsx           # Main app component
+  main.jsx          # Entry point
+public/             # Static assets
+```
+
+## Technologies Used
+
+- [React](https://react.dev/)
+- [Vite](https://vitejs.dev/)
+- [ESLint](https://eslint.org/)
+
+## Expanding ESLint
+
+For production, consider using TypeScript and type-aware lint rules.  
+See the [React + TypeScript template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for details.
+
+## Learn More
+
+- [Vite Documentation](https://vitejs.dev/)
+- [React Documentation](https://react.dev/)
+- [ESLint Documentation](https://eslint.org/)
+
+---
+
+Feel free to customize this README for
